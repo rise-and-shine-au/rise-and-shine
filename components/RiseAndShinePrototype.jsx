@@ -346,8 +346,8 @@ const RiseAndShinePrototype = () => {
                   <Mail className="text-purple-700 mt-1 mr-3 flex-shrink-0" size={20} />
                   <div>
                     <p className="font-semibold text-gray-900">Email</p>
-                    <a href="mailto:info@riseandshine.com" className="text-purple-700 hover:underline">
-                      info@riseandshine.com
+                    <a href="mailto:wananane@hotmail.com" className="text-purple-700 hover:underline">
+                      wananane@hotmail.com
                     </a>
                   </div>
                 </div>
@@ -357,7 +357,7 @@ const RiseAndShinePrototype = () => {
                   <div>
                     <p className="font-semibold text-gray-900">Phone</p>
                     <a href="tel:+1234567890" className="text-purple-700 hover:underline">
-                      +1 (234) 567-890
+                      +61 408 800 029
                     </a>
                   </div>
                 </div>
@@ -446,7 +446,7 @@ const RiseAndShinePrototype = () => {
               Empowering leaders to rise with confidence and compassion
             </p>
             <p className="text-purple-300 text-sm">
-              © 2024 Rise & Shine Transformational Coaching. All rights reserved.
+              © {new Date().getFullYear()} Rise & Shine Transformational Coaching. All rights reserved.
             </p>
           </div>
         </div>
